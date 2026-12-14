@@ -28,19 +28,30 @@
 
       <div class="kv_row">
         <div class="kv_key">
-          Updated On:
+          Imported:
         </div>
         <div class="kv_value">
           {{ $ds.UpdatedAt }}
         </div>
       </div>
 
+      {{ if $ds.RevisionDate }}
+      <div class="kv_row">
+        <div class="kv_key">
+          Released:
+        </div>
+        <div class="kv_value">
+          {{ $ds.RevisionDate }}
+        </div>
+      </div>
+      {{ end }}
+
       <div class="kv_row">
         <div class="kv_key">
           Records #:
         </div>
         <div class="kv_value">
-          {{ $ds.RecordCount }}
+          {{ commas $ds.RecordCount }}
         </div>
       </div>
 

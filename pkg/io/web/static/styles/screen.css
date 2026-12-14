@@ -465,6 +465,10 @@ td.nobg {
     background-color: #fafafa;
 }
 
+#advanced_selections fieldset table {
+    font-size: 0.85em;
+}
+
 input[type="text"] input[type="email"],
 input[type="file"],
 textarea {

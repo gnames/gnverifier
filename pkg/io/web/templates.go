@@ -8,6 +8,7 @@ import (
 	"path"
 	"strings"
 
+	"github.com/dustin/go-humanize"
 	vlib "github.com/gnames/gnlib/ent/verifier"
 	"github.com/labstack/echo/v4"
 )
@@ -78,6 +79,9 @@ func addFuncs(tmpl *template.Template) {
 	tmpl.Funcs(template.FuncMap{
 		"isEven": func(i int) bool {
 			return i%2 == 0
+		},
+		"commas": func(n int) string {
+			return humanize.Comma(int64(n))
 		},
 		"classification": func(pathStr, rankStr string) string {
 			if pathStr == "" {
