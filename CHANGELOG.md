@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## [v1.3.10] - 2026-12-14 Mon
+
+- Add: AviList to data-source picker on the Web GUI home page.
+- Add: "Released" field (RevisionDate) to the data-source Web page.
+- Add: thousands separators for record count on the data-source Web page.
+- Fix: rename "Updated On" to "Imported" on the data-source Web page.
+- Fix: smaller font for the data-source picker table.
+
 ## [v1.3.9] - 2026-11-09 Mon
 
 - Add: update modules.
