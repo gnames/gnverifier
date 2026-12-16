@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [v1.3.11] - 2026-12-16 Wed
+
+- Add: update modules (echo v4.16.6, go-runewidth v0.0.33, afero v1.16.1,
+  xz v0.5.18, x/crypto v0.62.0, x/net v0.65.0, x/sys v0.51.0, x/text v0.45.0,
+  x/tools v0.54.0).
+
 ## [v1.3.10] - 2026-12-14 Mon
 
 - Add: AviList to data-source picker on the Web GUI home page.
